@@ -19,7 +19,7 @@ from collections import defaultdict
 
 load_dotenv()
 
-TOKEN = os.getenv("TOKEN")
+TOKEN = MTQ1NTMyMjY0MzA2NTczMzE3MA.GrtGr7.vTlQQ3iWgI-UkKKbquEj9DE_44y5IsNR7E5ibw
 
 # 🔒 CONFIG
 MAIN_GUILD_ID = 1435238714707148853
